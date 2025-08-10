@@ -1,0 +1,60 @@
+    .attribution { 
+      font-size: 11px; 
+      text-align: center; 
+      margin-top: 16px;
+    }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+/* ちょいリセット */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 全体のフォント適用 */
+body {
+  font-family: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  background-color: hsl(212, 45%, 89%);
+  display: flex;              /* 子要素を横並びや縦並びにできるモード */
+  justify-content: center;    /* 横方向の中央寄せ */
+  align-items: center;        /* 縦方向の中央寄せ */
+  min-height: 100vh; 
+  
+}
+
+.card {
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 320px; /* 幅の最大値 */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* 影 */
+  width: 320px;
+}
+
+.card h1 {
+  font-size: 1.4rem;
+  margin: 16px 0 10px;
+  color: hsl(218, 44%, 22%);
+}
+
+.card p {
+  font-size: 15px;
+  color: hsl(216, 15%, 48%);
+  margin: 0 0 16px;
+}
+
+.card img {
+  width: 100%;
+  max-width: 288px; /* 画像の最大幅 */
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 16px; /* 中央寄せ＆下に余白 */
+}
